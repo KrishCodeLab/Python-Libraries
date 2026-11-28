@@ -36,3 +36,26 @@ A=np.array([[2,3],[4,5]])
 B=np.array([6,7])
 solution= np.linalg.solve(A,B)
 print(solution)
+
+
+# View vs Copies :
+# view : A view shares the original array's indexing data
+arr=np.array([10,20,30,40,50])
+new_arr=arr.view()
+new_arr[0]=100
+new_arr[1]=200
+print(arr)
+print(new_arr)
+
+# Basic slicing returns a view , while advanced indexing generally return a copy.
+
+# copy : A copy creates independent data.
+new_arr=np.array(arr)
+print(arr)
+# The original remains unchanged.
+
+# Handling missing and invalid values : Real world dataset are not always clean.
+arr=np.array([10,20,30,np.nan,40,50])
+
+# np.nan represent a missing numerical value.
+print(np.isnan(arr))
