@@ -16,3 +16,11 @@ print("\nSales data shape : ",sales_data.shape)
 print("\nSample data for 1st 3 restaurant : ",sales_data[0:3])
 
 
+# Total sales of Restaurant per year
+print(np.sum(sales_data,axis=0)) 
+
+# print yearly sales
+# [:]	Select all rows
+# [1:]	Select columns starting from index 1 until the end
+yearly_sales=np.sum(sales_data[:,1:],axis=0)
+print(yearly_sales)
