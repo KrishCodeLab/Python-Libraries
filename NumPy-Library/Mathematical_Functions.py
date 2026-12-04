@@ -33,6 +33,19 @@ print(np.mod(x,y))
 # remainder :
 print(np.remainder(x,y))
 
+
+
+
+# power / Roots : abs,sign,power,sqrt
+
 # power :
 print(np.power(x,y))
 
+# abs :
+print(np.abs(x-1.5))
+
+# sign
+print(np.sign(x-1.5))
+
+# sqrt
+print(np.sqrt(x))
