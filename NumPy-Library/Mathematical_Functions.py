@@ -23,3 +23,16 @@ print(np.floor_divide(x,y))
 
 # true_divide : 
 print(np.true_divide(x,y))
+
+
+# Remainder : mod,remainder,power,sqrt,cbrt
+
+# mod :
+print(np.mod(x,y))
+
+# remainder :
+print(np.remainder(x,y))
+
+# power :
+print(np.power(x,y))
+
