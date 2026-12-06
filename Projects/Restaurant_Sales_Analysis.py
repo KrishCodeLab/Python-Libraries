@@ -68,8 +68,13 @@ print(total_sale)
 # Highest sale :
 highest=np.max(np.sum(sales_data[:,1:],axis=1))
 
-print("Highest sale over is : ")
-print(highest)
-best_index = np.argmax(highest)
+print("Highest sale : ")
 
-print(best_index)
+best_index = np.argmax(np.sum(sales_data[:,1:],axis=1))
+
+best_restaurant=sales_data[best_index]
+print("================Best Performing Restaurant================")
+print("Restaurant ID:", best_restaurant[0])
+print("Total Revenue:", highest)
+print("Complete Information:", best_restaurant)
+
