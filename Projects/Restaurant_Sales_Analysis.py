@@ -24,3 +24,15 @@ print(np.sum(sales_data,axis=0))
 # [1:]	Select columns starting from index 1 until the end
 yearly_sales=np.sum(sales_data[:,1:],axis=0)
 print(yearly_sales)
+
+# Minimum sales of per restaurant
+
+print("Minimum Sale : ")
+min_sales=np.min(sales_data[:,1:],axis=1)
+print(min_sales)
+
+
+# Lowest sale of the year
+print("Lowest sale of year : ")
+lowest_sale=np.min(sales_data[:,1:],axis=0)
+print(lowest_sale)
