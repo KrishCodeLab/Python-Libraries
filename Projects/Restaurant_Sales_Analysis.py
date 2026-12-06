@@ -59,3 +59,17 @@ print(avg_Sale)
 print("Average sale of the year : ")
 avg_Sale=np.mean(sales_data[:,1:],axis=0)
 print(avg_Sale)
+
+# Total sale of each restaurant
+print("Total sale of each restaurant : ")
+total_sale=np.sum(sales_data[:,1:],axis=1)
+print(total_sale)
+
+# Highest sale :
+highest=np.max(np.sum(sales_data[:,1:],axis=1))
+
+print("Highest sale over is : ")
+print(highest)
+best_index = np.argmax(highest)
+
+print(best_index)
