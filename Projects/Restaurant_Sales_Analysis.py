@@ -36,3 +36,16 @@ print(min_sales)
 print("Lowest sale of year : ")
 lowest_sale=np.min(sales_data[:,1:],axis=0)
 print(lowest_sale)
+
+# Maximum sale of per restaurant
+
+print("Maximum Sale : ")
+max_sales=np.max(sales_data[:,1:],axis=1)
+print(max_sales)
+
+
+# Highest sale of the year
+print("Highest sale of the year : ")
+highest_sale=np.max(sales_data[:,1:],axis=0)
+print(highest_sale)
+
