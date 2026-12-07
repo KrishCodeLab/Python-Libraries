@@ -89,8 +89,9 @@ print("Restaurant ID:", worst_restaurant[0])
 print("Total Revenue:", lowest)
 print("Complete Information:", worst_restaurant)
 
-print(lowest)
+
 # # Rank Restaurant 
-# print("Sum for ranking")
-# revenue=np.sum(sales_data[:,1:],axis=1)
-# print(revenue)
+print("Sum for ranking")
+revenue=np.sum(sales_data[:,1:],axis=1)
+print(revenue)
+
