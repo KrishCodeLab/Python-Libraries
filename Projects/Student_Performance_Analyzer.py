@@ -10,3 +10,15 @@ marks=np.array([[99,98,95,96,93,98],
                 ,[89,49,81,86,90,93]
                 ,[99,67,98,72,77,93]
                 ])
+
+print("STUDENT PERFORMANCE ANALYZER")
+print("=" * 100)
+
+print(f"{'id':<8}{'Name':<12}",end="")
+
+for subject in subjects:
+  print(f"{subject:<14}",end="")
+
+print()
+
+print("="* 100)
