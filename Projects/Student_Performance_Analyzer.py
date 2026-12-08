@@ -39,5 +39,11 @@ Average_marks=np.mean(marks)
 print(f"Average Marks of Students : {Average_marks:.2f}")
 
 
+# Calculating Total Marks for each student
+print("Total Marks : ")
+for i in range(len(student_id)):
+  print(f"{'Total Marks of ':<8} {names[i] +' is :' :<14}",end="")
+  total_marks=np.sum(marks[i])
+  print(f"{total_marks}")
 
   
