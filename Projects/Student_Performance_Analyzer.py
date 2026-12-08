@@ -2,7 +2,7 @@
 import numpy as np
 
 names=np.array(["Krishna","Rahul","Sneha","Arjun","Siddhi","Sara"])
-subjects=np.array(["Python","Maths","English","DSA","Networking","DBMS"])
+subjects=np.array(["Python","Maths","English","WebDev","Networking","DBMS"])
 marks=np.array([[99,98,95,96,93,98],
                 [87,67,79,82,94,98],
                 [78,69,89,93,73,84]
@@ -18,7 +18,7 @@ print("=" * 100)
 print(f"{'id':<8}{'Name':<12}",end="")
 
 for subject in subjects:
-  print(f"{subject:<14}",end="")
+  print(f"{subject:<15}",end="")
 
 print()
 
@@ -29,6 +29,15 @@ for i in range(len(student_id)):
   print(f"{student_id[i]:<8}{names[i]:<12}",end="")
 
   for j in range(len(subjects)):
-    print(f"{marks[i][j]:<14}",end="")
+    print(f"{marks[i][j]:<15}",end="")
 
   print()
+
+print()
+# Calculate Student Average Marks :
+Average_marks=np.mean(marks)
+print(f"Average Marks of Students : {Average_marks:.2f}")
+
+
+
+  
