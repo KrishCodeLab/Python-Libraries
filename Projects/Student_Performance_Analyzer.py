@@ -10,6 +10,7 @@ marks=np.array([[99,98,95,96,93,98],
                 ,[89,49,81,86,90,93]
                 ,[99,67,98,72,77,93]
                 ])
+student_id=np.array([101,102,103,104,105,106])
 
 print("STUDENT PERFORMANCE ANALYZER")
 print("=" * 100)
@@ -22,3 +23,12 @@ for subject in subjects:
 print()
 
 print("="* 100)
+
+
+for i in range(len(student_id)):
+  print(f"{student_id[i]:<8}{names[i]:<12}",end="")
+
+  for j in range(len(subjects)):
+    print(f"{marks[i][j]:<14}",end="")
+
+  print()
