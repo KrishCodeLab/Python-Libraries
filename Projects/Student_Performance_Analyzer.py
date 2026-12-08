@@ -40,15 +40,15 @@ print(f"Average Marks of Students : {Average_marks:.2f}")
 
 
 # Calculating Total and Average of each student
-print("Total Marks : ")
-for i in range(len(student_id)):
- 
-  total_marks=np.sum(marks[i]) #Total
-  student_average=np.mean(marks[i]) #Average
 
+total_marks=np.sum(marks,axis=1) #Total
+student_average=np.mean(marks,axis=1) #Average
+
+# Print Student Information
+for i in range(len(student_id)):
   print(f"Student ID : {student_id[i]}")
   print(f"Student Name : {names[i]}")
-  print(f"Total Marks : {total_marks}")
-  print(f"Average Marks : {student_average:.2f}")
+  print(f"Total Marks : {total_marks[i]}")
+  print(f"Average Marks : {student_average[i]:.2f}")
   print("*"*50)
   
