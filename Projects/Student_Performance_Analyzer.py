@@ -51,4 +51,13 @@ for i in range(len(student_id)):
   print(f"Total Marks : {total_marks[i]}")
   print(f"Average Marks : {student_average[i]:.2f}")
   print("*"*50)
-  
+
+
+# Highest marks in dataset
+max_marks=np.max(marks)
+max_marks_index=np.argmax(marks)
+print(f"Highest Marks : {max_marks}")
+
+min_marks=np.min(marks)
+min_marks_index=np.argmax(marks)
+print(f"Lowest Marks : {min_marks}")
