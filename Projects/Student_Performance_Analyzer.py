@@ -34,9 +34,8 @@ for i in range(len(student_id)):
   print()
 
 print()
-# Calculate Student Average Marks :
-Average_marks=np.mean(marks)
-print(f"Average Marks of Students : {Average_marks:.2f}")
+
+
 
 
 # Calculating Total and Average of each student
@@ -61,3 +60,14 @@ print(f"Highest Marks : {max_marks}")
 min_marks=np.min(marks)
 min_marks_index=np.argmax(marks)
 print(f"Lowest Marks : {min_marks}")
+
+# Calculate average marks 
+Average_marks=np.mean(marks)
+print(f"Average Marks of Students : {Average_marks:.2f}")
+
+# Extract python marks of all students
+
+python_marks=marks[:,0]
+for i in range(len(names)):
+  print(f"{names[i]} marks in python is : ",python_marks[i])
+
