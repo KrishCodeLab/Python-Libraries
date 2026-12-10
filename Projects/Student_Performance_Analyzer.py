@@ -66,8 +66,18 @@ Average_marks=np.mean(marks)
 print(f"Average Marks of Students : {Average_marks:.2f}")
 
 # Extract python marks of all students
-
+print("*"*100)
+print("*"*15," : Python Marks : ","*"*15)
 python_marks=marks[:,0]
 for i in range(len(names)):
   print(f"{names[i]} marks in python is : ",python_marks[i])
+print("*"*100)
 
+# Calculate Average of each subject
+print("*"*100)
+print("*"*15," : Average Marks of Subjects : ","*"*15)
+subjects_average=np.mean(marks[0:,0:],axis=0)
+for i in range(len(subjects)):
+  print(f"{subjects[i]} average marks : {subjects_average[i]:.2f}")
+
+print("*"*100)
